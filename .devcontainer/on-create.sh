@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Install dependencies
 sudo apt-get update -y
-sudo apt-get install -y libxml2-utils mono-complete shellcheck
+sudo apt-get install -y libxml2-utils shellcheck
 
 # Configuration PATH
 mkdir -p ~/.local/bin
@@ -79,3 +79,11 @@ dotnet tool install -g dotnet-svcutil
 
 # Install deno
 sh -c "$(curl -fsSL https://deno.land/install.sh)" -- -y
+
+# Install dotnet 8.0/9.0 (dotnet-svcutil requires dotnet 8.0/9.0)
+curl -fsSLO --output-dir /tmp "https://dot.net/v1/dotnet-install.sh"
+chmod 755 /tmp/dotnet-install.sh
+/tmp/dotnet-install.sh --runtime dotnet --channel 8.0
+/tmp/dotnet-install.sh --runtime aspnetcore --channel 8.0
+/tmp/dotnet-install.sh --runtime dotnet --channel 9.0
+/tmp/dotnet-install.sh --runtime aspnetcore --channel 9.0
