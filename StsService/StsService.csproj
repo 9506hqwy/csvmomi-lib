@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFrameworks>net10.0;net472</TargetFrameworks>
-    <Version>9.1.1.0</Version>
+    <Version>9.1.2.0</Version>
     <LangVersion>15.0</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Deterministic>true</Deterministic>
@@ -15,11 +15,11 @@
   <PropertyGroup>
     <Authors>9506hqwy</Authors>
     <Copyright>Copyright (c) 2023 9506hqwy. All Rights Reserved.</Copyright>
-    <Description>This library is VMware vCenter Single Sign-On API 9.1.1.0-25714914 C# bindings.</Description>
+    <Description>This library is VMware vCenter Single Sign-On API 9.1.2.0-25947582 C# bindings.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/9506hqwy/csvmomi-lib</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageVersion>9.1.1</PackageVersion>
+    <PackageVersion>9.1.2</PackageVersion>
     <RepositoryUrl>https://github.com/9506hqwy/csvmomi-lib</RepositoryUrl>
   </PropertyGroup>
 

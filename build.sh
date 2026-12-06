@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-VERSION="9.1.1.0"
+VERSION="9.1.2.0"
 SPEC_URL="https://github.com/vmware/vcf-api-specs.git"
 
 if ! dotnet tool list -g dotnet-svcutil >/dev/null 2>&1; then
